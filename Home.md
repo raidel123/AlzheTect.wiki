@@ -1,1 +1,6 @@
-Welcome to the AlzheTect wiki!
+# Welcome to the AlzheTect Wiki
+
+This wiki contains development information as well as other important links regarding the development of Alzhetect. Please refer to the links on the right hand side of this page to get more information.
+
+* [[Github repository|https://github.com/raidel123/AlzheTect]]
+* Live Website: [VitalDevs](http://vitaldevs.com)
