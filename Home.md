@@ -4,3 +4,6 @@ This wiki contains development information as well as other important links rega
 
 * [[Github repository|https://github.com/raidel123/AlzheTect]]
 * Live Website: [VitalDevs](http://vitaldevs.com)
+
+## Table of Contents
+[[Training and Testing Data|Training and Testing Data]]
