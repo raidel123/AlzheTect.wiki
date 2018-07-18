@@ -7,4 +7,5 @@ This wiki contains development information as well as other important links rega
 
 ## Table of Contents
 [[Training and Testing Data|Training and Testing Data]]
+
 [[Database Information|Database]]
