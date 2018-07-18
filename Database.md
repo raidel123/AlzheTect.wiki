@@ -68,11 +68,12 @@ Return:
 * Results from querying the db as a pandas dataframe.
 
 ### Close Connection
-Always remember to close an opened connection.
-
 `CloseConnection(conn=conn)`
 
 Parameter(s):
 * _conn_ : opened connection to db (obtained from OpenConnection())
 
 Return: None
+
+Notes: 
+* Always remember to close an opened connection.
