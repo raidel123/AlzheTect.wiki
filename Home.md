@@ -6,10 +6,9 @@ This wiki contains development information as well as other important links rega
 * Live Website: [VitalDevs](http://vitaldevs.com)
 
 ## Table of Contents
-1. [[Training and Testing Data|Training and Testing Data]]
-
-2. [[Database Information|Database]]
-
-3. [[Data Pre-Processing|Data PreProcessing]]
-
-4. [[Machine Learning Models|Machine Learning]]
+1. [[Introduction|Introduction]]
+2. [[Data|Data]]
+3. [[Training and Testing Data|Training and Testing Data]]
+4. [[Database Information|Database]]
+5. [[Data Pre-Processing|Data PreProcessing]]
+6. [[Machine Learning Models|Machine Learning]]
