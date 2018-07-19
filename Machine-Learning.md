@@ -64,12 +64,16 @@ Notes: This function will train an svm classifier. It will train a model based o
 `svm_predict(model_loc, input_data)`
 
 Parameter(s):
+* _model_loc_ : filename (with/without) path of the location of the trained model
+* _input_data_ : name of csv file of string containing csv data to predict on
 
+Return: A dictionary containing the following fields for each of the predicted data sets:
+* RID of patient predicted on
+* Original diagnosis (DXCHANGE) of patient
+* Predicted diagnosis (DXCHANGE) of patient
+* Probability of the predicted diagnosis
 
-Return:
-
-
-Notes:
+Notes: This function will load the pre-trained model passed as parameter and predict on new data sets using the pre-trained model.
 
 ### K-Means
 
@@ -89,12 +93,16 @@ Notes: This function will train a k-means classifier, using k clusters (k=number
 `kmeans_predict(model_loc, input_data)`
 
 Parameter(s):
+* _model_loc_ : filename (with/without) path of the location of the trained model
+* _input_data_ : name of csv file of string containing csv data to predict on
 
+Return: A dictionary containing the following fields for each of the predicted data sets:
+* RID of patient predicted on
+* Original diagnosis (DXCHANGE) of patient
+* Predicted diagnosis (DXCHANGE) of patient
+* Probability of the predicted diagnosis
 
-Return:
-
-
-Notes:
+Notes: This function will load the pre-trained model passed as parameter and predict on new data sets using the pre-trained model.
 
 ### Deep Neural Network (DNN)
 
@@ -104,21 +112,28 @@ Notes:
 Parameter(s):
 * _src_ : input csv file or string that contains the information to train the classifier.
 * _model_loc_ : filename (with/without) path of the location to save the trained model
+* _weights_loc_ : filename (with/without) path of the location to save the trained model weights
 
 Return: None
 
-Notes: This function will train a DNN classifier with 11 layers (1 input + 9 hidden +  1 output). It will train a model based on the source _src_ file passed in as parameter and save the trained model to the specified _model_loc_ parameter.
+Notes: This function will train a DNN classifier with 11 layers (1 input + 9 hidden +  1 output) on keras using tensorflow. It will train a model based on the source _src_ file passed in as parameter and save the trained model to the specified _model_loc_ parameter.
 
 #### Predicting Diagnosis Classification
 `keras_testCN(model_loc, weights_loc, input_data, appcontext)`
 
 Parameter(s):
+* _model_loc_ : filename (with/without) path of the location of the trained model
+* _weights_loc_ : filename (with/without) path of the location of the trained model weights
+* _input_data_ : name of csv file of string containing csv data to predict on
+* _appcontext_ : application context if running from a web server
 
+Return: A dictionary containing the following fields for each of the predicted data sets:
+* RID of patient predicted on
+* Original diagnosis (DXCHANGE) of patient
+* Predicted diagnosis (DXCHANGE) of patient
+* Probability of the predicted diagnosis
 
-Return:
-
-
-Notes:
+Notes: This function will load the pre-trained model passed as parameter and predict on new data sets using the pre-trained model.
 
 #### Training Months-to-AD Classification
 `keras_train_time(src, model_loc, weights_loc)`
@@ -129,16 +144,20 @@ Parameter(s):
 
 Return: None
 
-Notes: This function will train a deep neural network classifier, using keras with a tensorflow backend. It will train a model based on the source _src_ file passed in as parameter and save the trained model to the specified _model_loc_ parameter.
-
+Notes: This function will train a DNN classifier with 11 layers (1 input + 9 hidden +  1 output) on keras using tensorflow. It will train a model based on the source _src_ file passed in as parameter and save the trained model to the specified _model_loc_ parameter.
 
 #### Predicting Months-to-AD Classification
 `keras_test_time(model_loc, weights_loc, input_data)`
 
 Parameter(s):
+* _model_loc_ : filename (with/without) path of the location of the trained model
+* _weights_loc_ : filename (with/without) path of the location of the trained model weights
+* _input_data_ : name of csv file of string containing csv data to predict on
 
+Return: A dictionary containing the following fields for each of the predicted data sets:
+* RID of patient predicted on
+* Original diagnosis (DXCHANGE) of patient
+* Predicted diagnosis (DXCHANGE) of patient
+* Probability of the predicted diagnosis
 
-Return:
-
-
-Notes:
+Notes: This function will load the pre-trained model passed as parameter and predict on new data sets using the pre-trained model.
