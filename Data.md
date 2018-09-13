@@ -1,1 +1,0 @@
-Talk about the data obtained, where was it obtained from, etc.
